@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucas Sezettre — CV</title>
+<meta name="description" content="CV de Lucas Sezettre, étudiant à l'École 42 — développeur fullstack.">
+<style>
+  :root {
+    --accent: #1f3864;
+    --bg: #f4f5f7;
+    --card: #ffffff;
+    --ink: #1a1c20;
+    --muted: #5c6370;
+    --rule: #d8dce3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --accent: #9db8e8;
+      --bg: #14161a;
+      --card: #1c1f24;
+      --ink: #e6e8ec;
+      --muted: #9aa2ae;
+      --rule: #2e333b;
+    }
+  }
+  :root[data-theme="dark"] {
+    --accent: #9db8e8;
+    --bg: #14161a;
+    --card: #1c1f24;
+    --ink: #e6e8ec;
+    --muted: #9aa2ae;
+    --rule: #2e333b;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Segoe UI", Roboto, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    -webkit-text-size-adjust: 100%;
+  }
+  .sheet {
+    max-width: 850px;
+    margin: 32px auto;
+    padding: 48px 56px 56px;
+    background: var(--card);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+  }
+
+  header { text-align: center; border-bottom: 2px solid var(--accent); padding-bottom: 14px; }
+  h1 {
+    margin: 0 0 4px;
+    font-size: 30px;
+    letter-spacing: .16em;
+    color: var(--accent);
+    font-weight: 700;
+  }
+  .role { margin: 0 0 10px; font-weight: 600; font-size: 16px; }
+  .contact { margin: 0; font-size: 13.5px; color: var(--muted); }
+  .contact a { color: var(--accent); text-decoration: none; }
+  .contact a:hover { text-decoration: underline; }
+  .sep { opacity: .5; padding: 0 6px; }
+
+  .intro { margin: 18px 0 0; }
+
+  h2 {
+    margin: 30px 0 12px;
+    font-size: 13px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 5px;
+    font-weight: 700;
+  }
+
+  .item { margin-top: 16px; }
+  .item:first-of-type { margin-top: 12px; }
+  .head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .head .what { font-weight: 400; }
+  .head .what strong { font-weight: 700; }
+  .head .when { font-style: italic; color: var(--muted); white-space: nowrap; font-size: 14px; }
+  .stack { font-style: italic; color: var(--muted); margin: 2px 0 6px; padding-left: 14px; font-size: 14px; }
+  .body { padding-left: 14px; margin: 0 0 5px; }
+  .body + .body { margin-top: 5px; }
+
+  .skills p { margin: 0 0 6px; }
+  .skills strong { color: var(--ink); }
+
+  .dl {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 7px 16px;
+    border: 1px solid var(--accent);
+    border-radius: 3px;
+    color: var(--accent);
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 600;
+  }
+  .dl:hover { background: var(--accent); color: var(--card); }
+
+  @media (max-width: 680px) {
+    body { font-size: 14.5px; }
+    .sheet { margin: 0; padding: 28px 20px 40px; border: none; border-radius: 0; }
+    h1 { font-size: 24px; letter-spacing: .1em; }
+    .head { gap: 2px; }
+    .head .when { font-size: 12.5px; order: -1; }
+    .contact { font-size: 13px; }
+    .sep { display: block; height: 0; overflow: hidden; }
+  }
+
+  @media print {
+    body { background: #fff; font-size: 10.5pt; }
+    .sheet { margin: 0; padding: 0; border: none; max-width: none; }
+    .dl { display: none; }
+    h2 { margin-top: 16px; }
+    .item { page-break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<main class="sheet">
+
+  <header>
+    <h1>LUCAS SEZETTRE</h1>
+    <p class="role">Étudiant École 42 — développeur fullstack</p>
+    <p class="contact">
+      Bobigny (93)<span class="sep">·</span>06 43 66 48 65<span class="sep">·</span><a href="mailto:lucas.sezettre@gmail.com">lucas.sezettre@gmail.com</a><span class="sep">·</span><a href="https://github.com/kirozz031">github.com/kirozz031</a><span class="sep">·</span><a href="https://www.linkedin.com/in/lusezett/">linkedin.com/in/lusezett</a>
+    </p>
+    <a class="dl" href="cv-lucas-sezettre.pdf" download>Télécharger le CV en PDF</a>
+  </header>
+
+  <p class="intro">Quatre ans de développement à l'École 42, du C système aux applications web conteneurisées. Backend Python et Node/TypeScript, interfaces en TypeScript, bases relationnelles, intégrations tierces et tests.</p>
+
+  <h2>Projets</h2>
+
+  <div class="item">
+    <div class="head">
+      <span class="what"><strong>Hackathon Stelogy — RH Flow</strong> · Du Word au formulaire web signé · En binôme, 24 h</span>
+      <span class="when">déc. 2026</span>
+    </div>
+    <p class="stack">Python · FastAPI · PostgreSQL · Jinja2 · LLM (Scaleway Generative APIs) · xhtml2pdf · pytest</p>
+    <p class="body">Application transformant des formulaires RH Word en formulaires web : espace de relecture et publication des modèles, circuit de validation, signature par lien, export PDF contrôlé en intégrité (SHA-256, journal chaîné).</p>
+    <p class="body">Contribution : rendu du formulaire à partir du JSON produit par le LLM — champs affichés ou masqués selon les réponses, tableaux à remplir, contrôle des saisies — et parcours de signature complet, du lien personnel envoyé par e-mail jusqu'aux signatures dans l'ordre.</p>
+  </div>
+
+  <div class="item">
+    <div class="head">
+      <span class="what"><strong>Blink</strong> — Automatisation de transactions e-commerce · Projet personnel</span>
+      <span class="when">2025 – 2026</span>
+    </div>
+    <p class="stack">Python 3.13 · async · HTTP bas niveau · WebSocket · TLS · PostgreSQL · Selenium/CDP · pytest</p>
+    <p class="body">Application intégrant une dizaine de plateformes marchandes : clients HTTP et WebSocket écrits from scratch, traitement d'événements temps réel, intégration de prestataires de paiement avec authentification 3-D Secure, alerting par webhook.</p>
+    <p class="body">Architecture : socle transverse mutualisé (logs, configuration, proxies), moteur générique réutilisé d'une intégration à l'autre, repli progressif sur quatre niveaux, packaging en exécutable autonome. 17 modules, 430 commits, 21 000 lignes de tests.</p>
+    <p class="body">Maintenance en conditions réelles face aux évolutions non annoncées des plateformes : détection de rupture, diagnostic par analyse de trafic, correction.</p>
+  </div>
+
+  <div class="item">
+    <div class="head">
+      <span class="what"><strong>ft_transcendence</strong> — Application web temps réel · École 42, en équipe de 4</span>
+      <span class="when">2025</span>
+    </div>
+    <p class="stack">TypeScript · Fastify 5 · Prisma / SQLite · Tailwind CSS · Docker · nginx</p>
+    <p class="body">Application monopage en TypeScript sans framework, API Fastify, authentification par sessions et cookies avec mots de passe hachés en bcrypt, gestion des amis, envoi d'avatars. Déploiement en deux conteneurs derrière un nginx en HTTPS. Noté 121/100.</p>
+  </div>
+
+  <div class="item">
+    <div class="head">
+      <span class="what"><strong>Autres projets 42</strong> — fondamentaux</span>
+      <span class="when">2022 – 2026</span>
+    </div>
+    <p class="body">Inception — infrastructure web multi-conteneurs (nginx TLS, WordPress php-fpm, MariaDB), Dockerfiles écrits à la main.</p>
+    <p class="body">ft_irc — serveur IRC en C++98 : sockets TCP, boucle epoll non bloquante, compatible clients standards.</p>
+    <p class="body">minishell — processus, descripteurs de fichiers, pipes, signaux. Philosophers — threads POSIX et accès concurrent.</p>
+  </div>
+
+  <h2>Formation</h2>
+
+  <div class="item">
+    <div class="head">
+      <span class="what"><strong>École 42 Paris</strong> — Cursus principal, niveau 10</span>
+      <span class="when">nov. 2022 – en cours</span>
+    </div>
+    <p class="body">Admis après la piscine de juillet 2022. Formation par projets et pair-review, sans cours ni professeurs : autoformation et autonomie de diagnostic.</p>
+  </div>
+
+  <div class="item">
+    <div class="head">
+      <span class="what"><strong>BTS SIO</strong> — première année</span>
+      <span class="when">2021 – 2022</span>
+    </div>
+  </div>
+
+  <div class="item">
+    <div class="head">
+      <span class="what"><strong>Baccalauréat STI2D</strong> option SIN — mention assez bien</span>
+      <span class="when">2021</span>
+    </div>
+  </div>
+
+  <h2>Compétences</h2>
+  <div class="skills">
+    <p><strong>Backend</strong> — Python (FastAPI, async), Node.js / TypeScript (Fastify), C, C++, PostgreSQL, SQLite / Prisma, API REST, WebSocket, authentification (sessions, bcrypt)</p>
+    <p><strong>Frontend</strong> — TypeScript, JavaScript, HTML, CSS, Tailwind, Jinja2 — SPA sans framework, formulaires dynamiques</p>
+    <p><strong>Outils</strong> — Git, Docker &amp; docker-compose, nginx (HTTPS), pytest, Linux (Debian, Ubuntu)</p>
+  </div>
+
+  <h2>Expérience professionnelle</h2>
+
+  <div class="item">
+    <div class="head">
+      <span class="what"><strong>Pharmabest</strong>, Paris — Employé polyvalent, parapharmacie (CDI 35 h/semaine)</span>
+      <span class="when">mars – oct. 2026</span>
+    </div>
+  </div>
+  <div class="item">
+    <div class="head">
+      <span class="what"><strong>Little Seoul</strong>, Paris — Employé de restauration (CDD d'usage, cumul ~18 mois)</span>
+      <span class="when">2023 – 2025</span>
+    </div>
+  </div>
+  <div class="item">
+    <div class="head">
+      <span class="what"><strong>KFC</strong> — Équipier polyvalent (CDI 15 h/semaine)</span>
+      <span class="when">déc. 2023 – mars 2024</span>
+    </div>
+  </div>
+  <div class="item">
+    <div class="head">
+      <span class="what"><strong>Burger King</strong> — Équipier polyvalent (CDI 25 h/semaine)</span>
+      <span class="when">mai – nov. 2022</span>
+    </div>
+    <p class="body">Quatre ans de salariat menés en parallèle des études, en horaires décalés, soirs et week-ends.</p>
+  </div>
+
+  <h2>Divers</h2>
+  <div class="skills">
+    <p><strong>Langues</strong> — Français natif, anglais technique (documentation, RFC), notions d'espagnol</p>
+    <p><strong>Mobilité</strong> — Permis A2, véhicule personnel — Île-de-France</p>
+  </div>
+
+</main>
+</body>
+</html>
